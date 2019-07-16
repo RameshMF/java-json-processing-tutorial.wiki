@@ -97,7 +97,7 @@ public class Post {
 }
 ```
 # Java JSON Write Example
-In this example, we write Post Java bean object into JSON file "posts.json". In the below example we use JsonGenerator.PRETTY_PRINTING configuration setting so we can set the writer for pretty printing.
+In this example, we convert Post Java object into a JSON object and then we write to a file named "posts.json". In the below example we use JsonGenerator.PRETTY_PRINTING configuration setting so we can set the writer for pretty printing.
 ```java
 package net.javaguides.jsonp.tutorial;
 
