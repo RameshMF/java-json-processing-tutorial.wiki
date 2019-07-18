@@ -16,7 +16,7 @@ Let's create a database and name it as "demo":
 ```sql
 mysql> create database demo;
 ```
-Use the following statement to create Images table in an above-created database:
+Use the following statement to create Students table in an above-created database:
 ```sql
 CREATE TABLE Students
 (
