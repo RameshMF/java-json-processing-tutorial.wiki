@@ -20,7 +20,7 @@ compile group: 'org.springframework', name: 'spring-beans', version: '5.2.1.RELE
 ```
 
 # Download JAR File
-https://repo1.maven.org/maven2/javax/servlet/javax.servlet-api/4.0.1/javax.servlet-api-4.0.1.jar
+https://www
 
 # Check for Latest Release 
 https://mvnrepository.com/artifact/org.springframework/spring-beans
