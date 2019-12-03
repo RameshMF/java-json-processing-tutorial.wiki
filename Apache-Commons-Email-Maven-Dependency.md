@@ -12,7 +12,7 @@ Copy below Apache Commons Email maven dependency and paste in your project pom.x
 
 
 ```
-#Apache Commons Email Gradle Dependency
+# Apache Commons Email Gradle Dependency
 Copy below Apache Commons Email gradle dependency and paste in your project build.gradle file:
 ```gradle
 // https://mvnrepository.com/artifact/org.apache.commons/commons-email
